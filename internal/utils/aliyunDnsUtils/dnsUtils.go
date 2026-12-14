@@ -10,8 +10,8 @@ package aliyunDnsUtils
 import (
 	"github.com/AghostPrj/ddns/internal/global"
 	"github.com/AghostPrj/ddns/internal/utils/dnsUtils"
-	aliDns "github.com/alibabacloud-go/alidns-20150109/v2/client"
-	aliOpenApi "github.com/alibabacloud-go/darabonba-openapi/client"
+	aliDns "github.com/alibabacloud-go/alidns-20150109/v5/client"
+	aliOpenApi "github.com/alibabacloud-go/darabonba-openapi/v2/client"
 	aliTea "github.com/alibabacloud-go/tea/tea"
 	log "github.com/sirupsen/logrus"
 	"github.com/spf13/viper"

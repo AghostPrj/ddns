@@ -1,7 +1,7 @@
 build : getDep clean amd64 arm64
 
 getDep:
-	go get -v -t -d ./...
+	go get -v -t ./...
 
 
 clean :
