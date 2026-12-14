@@ -27,7 +27,7 @@ func InitDnsClient() {
 	clientConfig := &aliOpenApi.Config{
 		AccessKeyId:     &tokenId,
 		AccessKeySecret: &tokenSecret,
-		RegionId:        aliTea.String("alidns.cn-hangzhou.aliyuncs.com"),
+		RegionId:        aliTea.String("cn-hangzhou"),
 	}
 	c, err := aliDns.NewClient(clientConfig)
 	if err != nil {
